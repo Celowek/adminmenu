@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="adminmenu"
+version="1.0.0"
+displayName="AdminMenu"
+description="Simple admin menu mod for Forge 1.20.1"
+authors="YourName"
